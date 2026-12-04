@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import { chromium } from "playwright";
 
-const orbCss = await fs.readFile(new URL("../content/content.css", import.meta.url), "utf8");
+const orbCss = await fs.readFile(new URL("../extension/content/content.css", import.meta.url), "utf8");
 const browser = await chromium.launch({
   headless: true,
   channel: process.env.APPLYFLOW_BROWSER_CHANNEL || "msedge",

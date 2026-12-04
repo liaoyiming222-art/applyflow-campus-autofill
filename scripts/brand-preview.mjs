@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../docs/brand/desk');
-const source = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const source = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../extension');
 const allowed = new Set(['sidepanel/sidepanel.html', 'sidepanel/sidepanel.css', 'sidepanel/sidepanel.js', 'shared/schema.js', 'content/content.js', 'content/content.css', 'icons/icon-16.png', 'icons/icon-32.png', 'icons/icon-48.png', 'icons/icon-128.png']);
 const local = new Set(['index.html', 'form.html', 'bridge.js']);
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.png': 'image/png', '.css': 'text/css; charset=utf-8' };

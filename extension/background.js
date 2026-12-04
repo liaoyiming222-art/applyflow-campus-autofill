@@ -1,4 +1,4 @@
-const INJECTION_FILES = ["shared/schema.js", "content/content.js"];
+const INJECTION_FILES = ["extension/shared/schema.js", "extension/content/content.js"];
 
 async function enableForTab(tab) {
   if (!tab?.id || !tab.url) return;
@@ -11,11 +11,11 @@ async function enableForTab(tab) {
 
   await chrome.scripting.insertCSS({
     target: { tabId: tab.id },
-    files: ["content/content.css"],
+    files: ["extension/content/content.css"],
   });
   await chrome.scripting.executeScript({
     target: { tabId: tab.id },
-    files: ["content/page-bridge.js"],
+    files: ["extension/content/page-bridge.js"],
     world: "MAIN",
   });
   await chrome.scripting.executeScript({
@@ -24,7 +24,7 @@ async function enableForTab(tab) {
   });
   await chrome.sidePanel.setOptions({
     tabId: tab.id,
-    path: "sidepanel/sidepanel.html",
+    path: "extension/sidepanel/sidepanel.html",
     enabled: true,
   });
   await chrome.action.setBadgeText({ tabId: tab.id, text: "" });

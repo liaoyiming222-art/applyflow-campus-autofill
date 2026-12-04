@@ -127,7 +127,7 @@ ApplyFlow 的单一用途是帮助校招及实习求职者重复填写招聘网�
 
 ## 发布前仍需准备
 
-- 128×128 或更大的方形扩展 Logo（项目 `icons/` 与 `store/assets/` 已提供）。
+- 128×128 或更大的方形扩展 Logo（项目 `extension/icons/` 与 `docs/store/assets/` 已提供）。
 - 至少一张清晰的功能截图。
 - 在 GitHub 仓库设置中启用 Pages，使隐私政策 URL 可访问。
 - 如 Partner Center 要求电子邮箱，填写开发者自己的公开支持邮箱。

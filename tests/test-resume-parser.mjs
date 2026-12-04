@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 
-await import("../shared/schema.js");
-await import("../profile/resume-parser.js");
+await import("../extension/shared/schema.js");
+await import("../extension/profile/resume-parser.js");
 
 const file = await readFile(new URL("./虚构测试简历-林晨曦_新增工作经历.docx", import.meta.url));
 const buffer = file.buffer.slice(file.byteOffset, file.byteOffset + file.byteLength);

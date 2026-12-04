@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <title>ApplyFlow 歌尔表单验收夹具</title>
-  <link rel="stylesheet" href="../content/content.css">
+  <link rel="stylesheet" href="../extension/content/content.css">
   <style>
     body{font:14px Arial;color:#172033;margin:24px}.layout{max-width:1080px;margin:auto}.section{border:1px solid #ddd;padding:18px;margin:18px 0}.section h2{margin-top:0}.ant-form-item{margin:12px 0}.ant-form-item-label{display:block;font-weight:600;margin-bottom:6px}.ant-input,.ant-select,.ant-calendar-picker{box-sizing:border-box;width:520px;max-width:100%;min-height:38px}.ant-input{padding:8px}.ant-select{position:relative}.ant-select-selection{border:1px solid #bbb;padding:9px;cursor:pointer}.ant-select-search__field{position:absolute;opacity:0;width:1px;height:1px}.ant-select-dropdown,.ant-select-tree-dropdown,.ant-calendar-picker-container{position:absolute;z-index:20;background:#fff;border:1px solid #aaa;box-shadow:0 4px 14px #0002;padding:8px}.ant-select-dropdown-hidden,.ant-select-tree-dropdown-hidden,.ant-calendar-picker-container-hidden{display:none}.ant-select-dropdown-menu-item,[role=treeitem],.ant-calendar-year-panel-year,.ant-calendar-month-panel-month,.ant-calendar-date{padding:6px;cursor:pointer}.ant-select-dropdown-menu-item:hover,[role=treeitem]:hover{background:#def}.ant-radio-wrapper{margin-right:16px}.add-more-btn{margin-top:12px;padding:8px 14px}.record{border-left:3px solid #7058e8;padding-left:14px;margin:16px 0}.months{display:grid;grid-template-columns:repeat(4,60px)}.days{display:grid;grid-template-columns:repeat(7,42px)}#testResult{display:block;white-space:pre-wrap;background:#101827;color:#d9e7ff;padding:12px}
   </style>
@@ -64,7 +64,7 @@ repeat("奖励荣誉","awards","添加新的奖励荣誉",()=>{const r=n("div",{
 const family=section("家庭关系");family.append(radio("是否有亲属在歌尔工作",["是","否"]),text("亲属姓名","亲属姓名"));
 section("其他技能").append(text("其他技能","其他技能"));
 </script>
-<script src="../shared/schema.js"></script><script src="../content/page-bridge.js"></script><script src="../content/content.js"></script>
+<script src="../extension/shared/schema.js"></script><script src="../extension/content/page-bridge.js"></script><script src="../extension/content/content.js"></script>
 <script>
 globalThis.runFixture=async()=>{const decoy=n("div",{class:"ant-select-dropdown"});decoy.append(n("li",{class:"ant-select-dropdown-menu-item",role:"option"},"上海"));document.body.append(decoy);const scan=await __applyFlowTest.send("APPLYFLOW_SCAN");const fill=await __applyFlowTest.send("APPLYFLOW_FILL");const values=[...document.querySelectorAll("input:not(.ant-select-search__field),textarea")].map(e=>({placeholder:e.placeholder,value:e.value,checked:e.checked}));const selected=[...document.querySelectorAll(".ant-select-selection-selected-value")].map(e=>e.title||e.textContent);const result={scan:{detected:scan.detectedControlCount,matched:scan.matchedFieldCount,fillable:scan.fillableCount},fill,values,selected,counts:{education:eduRecords.children.length,experience:experienceRecords.children.length,work:workRecords.children.length,projects:projectsRecords.children.length,languages:languagesRecords.children.length,awards:awardsRecords.children.length}};testResult.textContent=JSON.stringify(result,null,2);return result};
 </script></body></html>

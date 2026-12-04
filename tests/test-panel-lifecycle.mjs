@@ -17,7 +17,7 @@ globalThis.chrome = {
   tabs: { sendMessage: async (tabId, message) => sentMessages.push({ tabId, type: message.type }) },
 };
 
-await import(`../background.js?test=${Date.now()}`);
+await import(`../extension/background.js?test=${Date.now()}`);
 
 function createPort() {
   let messageListener;

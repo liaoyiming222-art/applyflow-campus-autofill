@@ -22,14 +22,16 @@
 - **常见表单控件**：文本、日期、下拉和明确的单选项。匹配情况取决于网页结构和控件实现。[查看兼容性与限制](docs/compatibility.md)
 - **档案保存在本地**：支持 JSON 档案导入与导出。主动填写时，匹配到的内容会写入当前招聘网页。开放性问题、验证码、附件上传和提交由用户处理。[查看隐私说明](PRIVACY.md)
 
-## 源码与贡献
+## 项目结构
 
-| 入口 | 内容 |
+| 目录 | 内容 |
 | --- | --- |
-| [`shared/schema.js`](shared/schema.js) | 档案结构、字段别名与匹配所用的规则 |
-| [`content/`](content/) | 招聘页面的字段识别、填入和反馈 |
-| [`profile/`](profile/) · [`sidepanel/`](sidepanel/) | 本地档案与填写侧栏 |
-| [`tests/`](tests/) · [贡献指南](CONTRIBUTING.md) | 虚构样例、回归用例与开发流程 |
-| [商店提交资料](store/EDGE_SUBMISSION.md) | Edge 打包、商店文案与审核流程 |
+| [`extension/`](extension/) | 字段识别与填写、本地档案、侧栏、图标和后台入口 |
+| [`_locales/`](_locales/) | 浏览器扩展的中英文资源 |
+| [`docs/`](docs/) | 安装、演示、兼容性和商店资料 |
+| [`scripts/`](scripts/) | 打包与开发辅助工具 |
+| [`tests/`](tests/) | 虚构示例、模拟表单和回归用例 |
 
-[MIT License](LICENSE) · [反馈问题](https://github.com/liaoyiming222-art/applyflow-campus-autofill/issues)
+在 Edge 中加载包含 `manifest.json` 的项目根目录。
+
+[贡献指南](CONTRIBUTING.md) · [MIT License](LICENSE) · [反馈问题](https://github.com/liaoyiming222-art/applyflow-campus-autofill/issues)

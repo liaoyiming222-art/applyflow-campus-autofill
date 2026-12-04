@@ -1,6 +1,6 @@
 import { chromium } from "playwright";
 
-const sidepanelUrl = new URL("../sidepanel/sidepanel.html", import.meta.url).href;
+const sidepanelUrl = new URL("../extension/sidepanel/sidepanel.html", import.meta.url).href;
 const browser = await chromium.launch({
   headless: true,
   channel: process.env.APPLYFLOW_BROWSER_CHANNEL || "msedge",

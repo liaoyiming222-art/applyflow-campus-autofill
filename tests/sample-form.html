@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <title>ApplyFlow 测试表单</title>
-    <link rel="stylesheet" href="../content/content.css">
+    <link rel="stylesheet" href="../extension/content/content.css">
     <style>label,.form-item{display:block;margin:12px 0}fieldset{margin:20px 0;padding:16px}input,select,textarea{margin-left:8px}.mock-options{margin-left:70px}.mock-options[hidden]{display:none}</style>
   </head>
   <body>
@@ -83,8 +83,8 @@
       document.querySelector("#experienceSection .add-more-btn").addEventListener("click", () => addRecord("experience"));
       document.querySelector("#projectSection .add-more-btn").addEventListener("click", () => addRecord("projects"));
     </script>
-    <script src="../shared/schema.js"></script>
-    <script src="../content/content.js"></script>
+    <script src="../extension/shared/schema.js"></script>
+    <script src="../extension/content/content.js"></script>
     <script>
       document.getElementById("mockGender").addEventListener("click", () => { document.getElementById("mockGenderOptions").hidden = false; });
       document.getElementById("mockGenderOptions").addEventListener("click", (event) => {

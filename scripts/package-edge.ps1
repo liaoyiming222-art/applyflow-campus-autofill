@@ -13,12 +13,7 @@ if (-not $OutputPath) {
 $output = Join-Path $projectRoot $OutputPath
 $items = @(
   "_locales",
-  "content",
-  "icons",
-  "profile",
-  "shared",
-  "sidepanel",
-  "background.js",
+  "extension",
   "manifest.json"
 )
 
