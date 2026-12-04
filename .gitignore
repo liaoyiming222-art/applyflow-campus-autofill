@@ -1,7 +1,8 @@
-# Edge/Chrome 发布产物
+# 发布产物
 ApplyFlow-Edge-*.zip
 
-# 本地依赖与测试输出
+# 本地工作副本、依赖与测试输出
+.review/
 node_modules/
 tests/rendered-resume/
 playwright-report/
@@ -13,4 +14,3 @@ test-results/
 .DS_Store
 Thumbs.db
 *.log
-
